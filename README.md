@@ -1,6 +1,6 @@
 # k-error-warning
 
-K0080 · 警告分级 · **v0.1.0** · K `>=0.8.5` · [MIT](LICENSE) · [生态目录](https://github.com/kense-labs/kense/tree/main/ecosystem)
+K0080 · 警告分级 · **v0.1.1** · K `>=0.8.5` · [MIT](LICENSE) · [生态目录](https://github.com/kense-labs/kense/tree/main/ecosystem)
 
 分级警告发射与升级器，按 info(0)/warn(1)/error(2) 统计警告，达到拒绝阈值或超出预算时升级为阻断错误。
 
@@ -11,7 +11,7 @@ K0080 · 警告分级 · **v0.1.0** · K `>=0.8.5` · [MIT](LICENSE) · [生态�
 在消费项目运行以下命令安装并锁定兼容版本，随后在源码中 `import error_warning;`：
 
 ```sh
-k add kense-labs/k-error-warning --version "^0.1.0"
+k add kense-labs/k-error-warning --version "^0.1.1"
 k lock
 k audit
 ```
