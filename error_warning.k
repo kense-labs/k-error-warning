@@ -1,6 +1,6 @@
 namespace error_warning;
 import std;
-import .internal.core;
+import .internal.error_warning_core;
 
 struct WarningSink {
     deny_level:      i64 = 2,
@@ -18,7 +18,7 @@ fn warning_diagnostic(rc: i64) -> const u8[:] {
 
 fn emit_warning(sink: WarningSink&, code: i64, level: i64, escalated: bool&) -> i64 {
     escalated = false;
-    if code <= 0 || !core::valid_level(level) || sink.max_warnings < 1 {
+    if code <= 0 || !error_warning_core::valid_level(level) || sink.max_warnings < 1 {
         return 1;
     }
     if level >= sink.deny_level {

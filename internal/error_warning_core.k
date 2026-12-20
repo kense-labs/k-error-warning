@@ -1,4 +1,4 @@
-namespace core;
+namespace error_warning_core;
 import std;
 
 fn valid_level(lv: i64) -> bool {
