@@ -28,4 +28,12 @@ fn main() {
             }
         }
     }
+    var s = error_warning::WarningSink { deny_level: 2, max_warnings: 2, emitted: 1, escalated_count: 0 };
+    let rem1 = error_warning::remaining_budget(s);
+    error_warning::set_werror(s, true);
+    var esc = false;
+    let rc_w = error_warning::emit_warning(s, 5, 1, esc);
+    let esc_ok = error_warning::has_escalated(s) && error_warning::level_name(1) == "warn";
+    error_warning::reset_sink(s);
+    law(k, true, rc_w == 2, rem1 == 1 && esc && esc_ok && !error_warning::has_escalated(s) && error_warning::remaining_budget(s) == 2);
 }

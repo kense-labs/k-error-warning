@@ -3,8 +3,13 @@
 建议导入名为 `error_warning`。以下为讨论用伪签名，未承诺 K ABI。
 
 ```text
-emit_warning(input, options) -> Result
-warning_diagnostic(error) -> Diagnostic
+emit_warning(sink, code, level, escalated) -> i64
+remaining_budget(sink) -> i64
+has_escalated(sink) -> bool
+level_name(level) -> const u8[:]
+set_werror(sink, enabled)
+reset_sink(sink)
+warning_diagnostic(rc) -> const u8[:]
 ```
 
 | 契约 | 含义 |

@@ -2,6 +2,11 @@
 
 All notable changes to `k-error-warning` follow [SemVer 2.0.0](https://semver.org/) and the K ecosystem versioning policy.
 
+## [0.2.0] - 2026-12-21
+
+### Added
+- `reset_sink`, `remaining_budget`, `has_escalated`, `level_name`, and `set_werror` for warning sink lifecycle and `-Werror` escalation control.
+
 ## [0.1.3] - 2026-12-21
 
 ### Performance & Verification
