@@ -9,14 +9,14 @@ struct WarningSink {
     escalated_count: i64 = 0,
 }
 
-fn warning_diagnostic(rc: i64) -> const u8[:] {
+inline fn warning_diagnostic(rc: i64) -> const u8[:] {
     if rc == 0 { return "ok"; }
     if rc == 1 { return "invalid warning level or config"; }
     if rc == 2 { return "warning escalated to error"; }
     return "warning budget exceeded";
 }
 
-fn emit_warning(sink: WarningSink&, code: i64, level: i64, escalated: bool&) -> i64 {
+inline fn emit_warning(sink: WarningSink&, code: i64, level: i64, escalated: bool&) -> i64 {
     escalated = false;
     if code <= 0 || !error_warning_core::valid_level(level) || sink.max_warnings < 1 {
         return 1;
