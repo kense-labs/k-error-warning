@@ -4,5 +4,12 @@
   "mutant": [
     "if level >= sink.deny_level",
     "if level > sink.deny_level"
-  ]
+  ],
+  "verifiedBounds": {
+    "full": 46,
+    "prefix": 45,
+    "previousFull": 45,
+    "previousSource": "1eaf84fa2047db996c0e1a4975239ad2e7b6368f",
+    "preservedRowsSha256": "9b1146022fa8810f21031700038e7c7fe93b54a48bd805a0362662f0cde2a298"
+  }
 }
