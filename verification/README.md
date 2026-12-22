@@ -1,19 +1,19 @@
 # 有限域契约验证
 
-- 实现提交 `1eaf84fa2047db996c0e1a4975239ad2e7b6368f`，工具 `k v0.8.5 (runtime 05df1a2ae2ee)`
+- 实现提交 `a7299ae7790a39d3b4bd07f14010ccf2fbb08bca`，工具 `k v0.8.5 (runtime 05df1a2ae2ee)`
 - [端到端程序](../tests/e2e.k) 通过。验证范围为分级警告发射与升级器，按 info(0)/warn(1)/error(2) 统计警告，达到拒绝阈值或超出预算时升级为阻断错误。
-- [独立判据及枚举](model.k) 生成 45 个观察值，期望为真的有 12 个，为假的有 33 个。
+- [独立判据及枚举](model.k) 生成 46 个观察值，期望为真的有 13 个，为假的有 33 个。
 - 输入边界为枚举警告级别 -1..3、拒绝阈值 1..3 与已发计数，核对阈值边界升级与预算上限阻断。
-- 契约文件 SHA-256 为 `f320c366ce65124d7f91db03de649597bf3db0c7a06b35602e1955647bfc1696`。
+- 契约文件 SHA-256 为 `07b5f16d930d3534c40a609f1f686c8d5e049ce2af5aaa3b94cee256f0b4e56d`。
 
 ## 结果
 
 ```text
-states: 89 generated, 45 distinct, 0 left on queue, depth 2
-actions (times enabled): Done=44 Evaluate=44
-VERDICT: PASS
 states: 91 generated, 46 distinct, 0 left on queue, depth 2
 actions (times enabled): Done=45 Evaluate=45
+VERDICT: PASS
+states: 93 generated, 47 distinct, 0 left on queue, depth 2
+actions (times enabled): Done=46 Evaluate=46
 VERDICT: PASS
 ```
 
